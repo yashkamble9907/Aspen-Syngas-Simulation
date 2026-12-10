@@ -38,7 +38,7 @@ This project models **syngas (H₂ + CO) production** using a **self-supporting 
 ## 📂 Repository Contents
 - `solution.pdf` → Detailed project write-up.  
 - `problem.pdf` → Step-by-step lab/simulation procedure.  
-- `devashish.apwz` → Aspen Plus simulation file.  
+- `yash.apwz` → Aspen Plus simulation file.  
 
 ---
 
@@ -57,6 +57,6 @@ This project models **syngas (H₂ + CO) production** using a **self-supporting 
 ---
 
 ## 🔗 Author
-**[Yash Kamble]**  
+**Yash Kamble**  
 B.Tech Chemical Engineering, IIT (ISM) Dhanbad  
 
